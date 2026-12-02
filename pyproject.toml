@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotpot-rl"
+version = "0.1.0"
+description = "Mini-hotpot restaurant advance-preparation RL simulation"
+requires-python = ">=3.10"
+dependencies = [
+  "gymnasium>=1.0,<2", "stable-baselines3>=2.4,<3",
+  "numpy>=1.24,<3", "pandas>=2,<3", "torch>=2.0",
+  "tensorboard>=2.12", "matplotlib>=3.7", "pytest>=8"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

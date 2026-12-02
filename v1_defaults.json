@@ -1,0 +1,22 @@
+{
+  "schema_version": "v1",
+  "operation": "10:00-22:00, 48 decisions per day, 15 minutes per decision",
+  "raw_ingredient_supply": "assumed sufficient; no raw inventory or raw stockouts",
+  "decision_interval_minutes": 15,
+  "internal_resolution_minutes": 1,
+  "preparation_lead_time_minutes": 20,
+  "last_admission": "21:00",
+  "seating_limit": 50,
+  "action_space": "Discrete(9), start 0..8 sets",
+  "prep_capacity_wip": 12,
+  "storage_slots_reserved_ready_plus_wip": 30,
+  "initial_ready_stock": 4,
+  "customer_patience_minutes": [20, 35],
+  "patience_grace_minutes": 5,
+  "dining_duration_minutes": [40, 60],
+  "reward": {"per_served": 2.0, "per_waiting_customer_minute": -0.05,
+             "per_ingredient_abandonment": -12.0, "per_closing_unfulfilled": -12.0,
+             "per_prepared_set_discarded": -3.0},
+  "natural_terminal_step": 48,
+  "normal_episode_truncated": false
+}
