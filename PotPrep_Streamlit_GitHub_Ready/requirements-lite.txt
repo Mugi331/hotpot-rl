@@ -1,0 +1,8 @@
+# Optional emergency fallback: use only if full PyTorch build cannot run on Streamlit Cloud.
+# Replace requirements.txt CONTENTS with this file; do not rename this file to another random name.
+# All VERIFIED audit replays and training/performance plots still work.
+# Fresh simulation with saved models and network weight inspection become unavailable.
+streamlit==1.58.0
+pandas>=2.2,<3
+numpy>=2.0,<3
+plotly>=5.24,<7

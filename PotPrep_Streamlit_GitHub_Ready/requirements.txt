@@ -1,0 +1,5 @@
+streamlit==1.58.0
+stable-baselines3==2.9.2
+pandas>=2.2,<3
+numpy>=2.0,<3
+plotly>=5.24,<7

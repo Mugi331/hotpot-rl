@@ -1,0 +1,16 @@
+{
+  "package": "PotPrep Streamlit Research Prototype",
+  "version": "1.0.0",
+  "source_archive_sha256": "81a214ad1036cd28d12586289665420ed15ba32a03e5aa9fa841de6569ba1167",
+  "source_env_sha256": "c601abad78f3e8740ded92fc66650655c35b90a68107becec61efed3d9a6d3db",
+  "source_env_unmodified": true,
+  "models": {
+    "dqn_sha256": "9cb73fc1e847fdf8ca80ba98f0fc6c2b14f1263afc36015f94f3a79b665ef89c",
+    "ppo_sha256": "e8d18c2114bdbd6e3ac41a467014bb3888209d468adef23beeb07441d754f797",
+    "a2c_sha256": "6e59d93c240dc671f8643941c227ba62c23e611e9788390d5e093e974efa7990"
+  },
+  "data_origin": "Verified v1.5 experiment operational audit (04A), development seeds 3000-3019",
+  "heldout_test_used": false,
+  "hardware_data": "simulated, not linked to hardware",
+  "training_updates_in_app": false
+}
